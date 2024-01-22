@@ -2,7 +2,7 @@
 
 ## Branch creation
 
-All new feature branches should be based on the Development branch (Dev)
+All new feature branches should be based on the Development branch (dev)
 ...
 
 ## Branch naming convention
